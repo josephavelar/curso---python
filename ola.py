@@ -1,0 +1,18 @@
+nome = input("qual é o seu nome?")
+idade = input("qual é a sua idade?")
+print ("olá,",nome)
+print ("você tem", idade, "anos.")
+
+nome = input("qual é o seu nome")
+estado = input ("qual sua cidade")
+print ("ola,",nome)
+print ( "sua cidade", estado) 
+
+nome = input ("qual é seu nome?")
+idade = input ("qual sua idade?")
+cidade = input ("qual sua cidae")
+profissão = input ("qual sua profissão?")
+print ("olá,",nome)
+print ("você tem", idade, "anos.")
+print ("sua cidade,", cidade)
+print ("sua profissão é?", profissão)
